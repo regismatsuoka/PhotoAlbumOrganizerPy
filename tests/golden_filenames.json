@@ -1,0 +1,30 @@
+{
+  "contract_version": 1,
+  "cases": [
+    {
+      "name": "standard",
+      "filename": "20220210_BARUERI-SP_REGIS-KALEO-PEDRO_PARQUE-AQUATICO-FORMATURA_063922.jpg",
+      "compliant": true,
+      "date": "2022-02-10",
+      "people": ["REGIS", "KALEO", "PEDRO"]
+    },
+    {
+      "name": "partial date",
+      "filename": "2010MMDD_LOCAL_PERSON_TAG_000123.jpg",
+      "compliant": true,
+      "date": null,
+      "date_token": "2010MMDD"
+    },
+    {
+      "name": "legacy",
+      "filename": "IMG_20220210_1234.jpg",
+      "compliant": false
+    },
+    {
+      "name": "identification",
+      "filename": "20261124_LOCAL_PESSOA_TAG_000001_SAYTRON_20261124.jpg",
+      "compliant": true,
+      "identified_by": "SAYTRON"
+    }
+  ]
+}
